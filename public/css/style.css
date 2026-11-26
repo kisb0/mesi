@@ -173,3 +173,10 @@ img.fx-img{scale:1.12;translate:0 var(--fx-py,0px);will-change:translate}
 
 .brand-logo{display:block;height:78px;width:auto;margin:-6px 0}
 @media (max-width:480px){.brand-logo{height:62px;margin:-4px 0}}
+
+/* Telefon: a naptár napjai legyenek könnyen koppinthatók (min. 44 px magas) */
+@media (max-width:560px){
+  .kbk-grid{gap:4px}
+  .kbk-day{aspect-ratio:auto;min-height:44px}
+  .kbk-nav button{width:44px;height:44px}
+}
